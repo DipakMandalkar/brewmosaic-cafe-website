@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "BrewMosaic Café"
+version = "1.0.0"
+id = "artifacts/brewmosaic"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+localPort = 22811
+name = "web"
+paths = ["/"]
+
+[services.development]
+run = "pnpm --filter @workspace/brewmosaic run dev"
+
+[services.env]
+PORT = "22811"
+BASE_PATH = "/"
+
+[services.production]
+build = ["pnpm", "--filter", "@workspace/brewmosaic", "run", "build"]
+publicDir = "artifacts/brewmosaic/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"

@@ -1,0 +1,18 @@
+packages:
+  "framer-motion": "For premium page transitions, scroll reveals, and micro-interactions"
+  "react-hook-form": "For robust contact form state management"
+  "@hookform/resolvers": "For Zod schema validation in the contact form"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility to safely merge Tailwind CSS classes"
+
+images:
+  - path: "artifacts/brewmosaic/public/images/logo.png"
+    description: "Minimalist geometric logo mark of a stylized coffee cup and leaf, deep warm espresso brown color, transparent background, flat vector style"
+    aspect_ratio: "1:1"
+  - path: "artifacts/brewmosaic/public/images/pattern-bg.png"
+    description: "Subtle warm paper texture with very faint, abstract coffee stain rings and watercolor washes in light cream and beige, seamless pattern style"
+    aspect_ratio: "16:9"
+
+notes:
+  - "The app uses a static aesthetic with dummy mutations for contact forms to demonstrate completeness without a backend."
+  - "Theme heavily relies on CSS variables for a warm, cozy cafe aesthetic."
